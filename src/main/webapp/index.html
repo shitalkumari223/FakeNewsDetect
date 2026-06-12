@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake news detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>📰Fake news detector</h2>
+    <form action="analyze"
+    method="Post"
+    onsubmit="return validateForm()">  <!-- post = data hidden in url but get = data show in url -->
+    <textarea id="news" 
+    name="text" placeholder="Paste news here...."></textarea>
+    <br><br>
+        <p id="count">
+        Character : 0
+        </p>
+        <button type="submit">analyze</button>
+        </form>
+            <div id="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

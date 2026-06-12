@@ -1,0 +1,42 @@
+body{
+    font-family: Arial;
+    background: #95481c;
+    text-align: center;
+}
+
+.container {
+    background: rgb(255, 216, 182);
+    padding: 20px;
+    margin: auto;
+    margin-top: 50px;
+    width: 60%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+    text-align:center;
+}
+
+textarea{
+    width: 90%;
+    height: 120px;
+    font-size: 16px;
+    padding:10px
+}
+
+buttom {
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top:20px;
+    background-color:  rgb(238, 215, 250);
+}
+.fake {
+    color: red;
+    font-weight: bold;
+    font-size:24px;
+
+}
+
+.real {
+    color: green;
+    font-weight: bold;
+    font-size: 24px;
+}
